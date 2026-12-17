@@ -1,14 +1,14 @@
 <p align="center">
   <a href="https://celsaris.github.io/">
-    <img src="./banner.png" alt="Celsaris — Quiet iOS apps, built to stay on your device." width="100%" />
+    <img src="./banner.png" alt="Celsaris — Software built to a higher standard." width="100%" />
   </a>
 </p>
 
-## Quiet iOS apps, built to stay on your device.
+## Software built to a higher standard.
 
-**Celsaris** builds small, focused iPhone apps designed around local-first privacy — no accounts, no external servers holding your files, and no ads or analytics.
+**Celsaris** is a software studio crafting thoughtful mobile and web products for finance, learning, and daily life.
 
-### Apps
+### Products
 
 | App | Description | Links |
 | --- | --- | --- |
@@ -16,9 +16,9 @@
 
 ### Principles
 
-- **On-device first** — Core processing runs directly on your iPhone and works offline.
-- **No account, no tracking** — Open the app and start immediately with zero ad or analytics SDKs.
-- **Your data stays yours** — Stored locally or in your own private iCloud, with standard exports always available.
+- **Purpose-built** — Every product is designed around a real everyday problem, without unnecessary clutter.
+- **Crafted to last** — Clear interfaces, responsive performance, and careful attention to daily usability.
+- **Built for trust** — Transparent about how data is handled, choosing the right architecture for each product.
 
 ### Links
 
