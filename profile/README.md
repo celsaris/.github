@@ -24,9 +24,10 @@
 
 Alongside our own products, Celsaris takes on a limited number of client engineering engagements:
 
+- **Messaging, Social APIs & AI Chatbots** — Omnichannel inbox systems, AI chatbots, and production integrations (`Meta Messenger & Instagram API`, `WhatsApp Business Cloud API`, `Zalo OA / ZNS`, webhooks & automation)
 - **Mobile applications** — Native iOS and cross-platform apps (`Swift`, `SwiftUI`, `React Native`, `Expo`)
 - **Web applications** — Maintainable SaaS interfaces, dashboards, and product sites (`TypeScript`, `React`, `Next.js`)
-- **Backend & performance** — API architecture, database optimization, and profiling (`NestJS`, `Node.js`, `MongoDB`, `PostgreSQL`)
+- **Backend & performance** — High-throughput API architecture, database tuning, and profiling (`NestJS`, `Node.js`, `MongoDB`, `Redis`, `RabbitMQ`)
 
 Project inquiries: [celsaris.support@gmail.com](mailto:celsaris.support@gmail.com)
 
