@@ -20,10 +20,22 @@
 - **Crafted to last** — Clear interfaces, responsive performance, and careful attention to daily usability.
 - **Built for trust** — Transparent about how data is handled, choosing the right architecture for each product.
 
+### Work with us
+
+Alongside our own products, Celsaris takes on a limited number of client engineering engagements:
+
+- **Mobile applications** — Native iOS and cross-platform apps (`Swift`, `SwiftUI`, `React Native`, `Expo`)
+- **Web applications** — Maintainable SaaS interfaces, dashboards, and product sites (`TypeScript`, `React`, `Next.js`)
+- **Backend & performance** — API architecture, database optimization, and profiling (`NestJS`, `Node.js`, `MongoDB`, `PostgreSQL`)
+
+Project inquiries: [celsaris.support@gmail.com](mailto:celsaris.support@gmail.com)
+
 ### Links
 
 - Website: [celsaris.github.io](https://celsaris.github.io/) ([日本語](https://celsaris.github.io/ja/))
 - X: [@celsaris](https://x.com/celsaris)
+- Threads: [@celsaris.hq](https://www.threads.com/@celsaris.hq)
+- Instagram: [@celsaris.hq](https://www.instagram.com/celsaris.hq/)
 - Zenn: [zenn.dev/celsaris](https://zenn.dev/celsaris)
 - Reddit: [u/celsaris](https://www.reddit.com/user/celsaris/)
-- Support: [celsaris.support@gmail.com](mailto:celsaris.support@gmail.com)
+- Contact: [celsaris.support@gmail.com](mailto:celsaris.support@gmail.com)
